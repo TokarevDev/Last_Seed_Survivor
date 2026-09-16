@@ -474,7 +474,7 @@ Third-party packages and assets retain their respective vendor or upstream licen
 
 ## Author
 
-Oleksandr Tokarev
+Alexander Tokarev
 
 Unity Developer
 
