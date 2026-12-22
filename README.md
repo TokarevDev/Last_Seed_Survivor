@@ -478,4 +478,4 @@ Alexander Tokarev
 
 Unity Developer
 
-[Portfolio](https://tokarevdev.github.io/) · [Email](mailto:otokarev@gmail.com)
+[Portfolio](https://tokarevdev.github.io/) · [Email](mailto:otokarevdev@gmail.com)
